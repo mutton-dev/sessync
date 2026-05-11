@@ -45,10 +45,10 @@ cp examples/claude-commands/save-session.md .claude/commands/
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.sh | bash
 
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.ps1 | iex
+irm https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.ps1 | iex
 ```
 
 セットアップスクリプトは以下を自動設定します:

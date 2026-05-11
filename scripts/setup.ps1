@@ -1,6 +1,6 @@
 # sessync セットアップスクリプト (Windows) - 対話式
 # 使い方: PowerShellで実行
-#   iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.ps1 | iex
+#   iwr -useb https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.ps1 | iex
 #   .\setup.ps1 -Version v0.1.0                    # バージョン指定
 #   .\setup.ps1 -ProjectDir C:\path\to\project     # プロジェクトパス指定（非対話）
 
@@ -10,7 +10,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$Repo = "ronkovic/sessync"
+$Repo = "mutton-dev/sessync"
 
 function Write-Info { param($msg) Write-Host "[INFO] $msg" -ForegroundColor Green }
 function Write-Warn { param($msg) Write-Host "[WARN] $msg" -ForegroundColor Yellow }

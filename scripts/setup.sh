@@ -3,11 +3,11 @@ set -e
 
 # sessync セットアップスクリプト（対話式）
 # 使い方:
-#   curl -sSL https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.sh | bash
+#   curl -sSL https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.sh | bash
 #   curl -sSL ... | bash -s -- -v v0.1.0           # バージョン指定
 #   curl -sSL ... | bash -s -- -p /path/to/project # プロジェクトパス指定（非対話）
 
-REPO="ronkovic/sessync"
+REPO="mutton-dev/sessync"
 VERSION="latest"
 PROJECT_DIR=""
 TEMP_FILE=""

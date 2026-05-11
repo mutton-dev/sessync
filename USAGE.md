@@ -11,12 +11,12 @@
 
 **Linux / macOS:**
 ```bash
-curl -sSL https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.sh | bash
+curl -sSL https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.ps1 | iex
 ```
 
 ### セットアップスクリプトのオプション

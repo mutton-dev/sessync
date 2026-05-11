@@ -1,7 +1,7 @@
 # Claude Session Analytics (sessync)
 
-[![CI](https://github.com/ronkovic/sessync/actions/workflows/ci.yml/badge.svg)](https://github.com/ronkovic/sessync/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/ronkovic/sessync)](https://github.com/ronkovic/sessync/releases)
+[![CI](https://github.com/mutton-dev/sessync/actions/workflows/ci.yml/badge.svg)](https://github.com/mutton-dev/sessync/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/mutton-dev/sessync)](https://github.com/mutton-dev/sessync/releases)
 [![Coverage](https://img.shields.io/badge/coverage-80.41%25-brightgreen)](./tests/README.md)
 
 Claude Codeのセッションログを BigQuery にアップロードするRustツール
@@ -26,12 +26,12 @@ Claude Codeのセッションログを BigQuery にアップロードするRust�
 
 **Linux / macOS:**
 ```bash
-curl -sSL https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.sh | bash
+curl -sSL https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.sh | bash
 ```
 
 **Windows (PowerShell):**
 ```powershell
-iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.ps1 | iex
 ```
 
 対話式セットアップでは以下を入力します：
@@ -48,10 +48,10 @@ iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.
 
 ```bash
 # Linux/macOS - パス指定
-curl -sSL https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.sh | bash -s -- -p /path/to/project
+curl -sSL https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.sh | bash -s -- -p /path/to/project
 
 # Windows - パス指定
-iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.ps1 | iex; .\setup.ps1 -ProjectDir C:\path\to\project
+iwr -useb https://raw.githubusercontent.com/mutton-dev/sessync/main/scripts/setup.ps1 | iex; .\setup.ps1 -ProjectDir C:\path\to\project
 ```
 
 ### ローカル開発・カスタマイズ用
@@ -60,7 +60,7 @@ iwr -useb https://raw.githubusercontent.com/ronkovic/sessync/main/scripts/setup.
 
 ```bash
 # リポジトリをクローン
-git clone git@github.com:ronkovic/sessync.git
+git clone git@github.com:mutton-dev/sessync.git
 cd sessync
 
 # セットアップスクリプトを実行
